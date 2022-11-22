@@ -34,9 +34,9 @@
 
 ## Tags
 
-* Logged in users can create a tag on a photo that they have uploaded
-* Logged in users can delete a tag they have posted
-* Logged in or logged out users can view all tags for a photo on the Photo Details Page
+* Logged in users can create a tag on a post that they have uploaded
+* Logged in users can delete a tag they have added to a post
+* Logged in or logged out users can view all tags for a post at the bottom of the post
 
 ###Bonus Features
 
