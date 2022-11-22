@@ -95,3 +95,17 @@
   * When I'm on the `/feed` or `/posts` page:
     * I can unlike posts
       * So that I can remove my like from the post in case it was done on accident
+
+## Tags
+
+### Adding Tags to a Post
+* As a logged in user, I want to be able to add tags to my posts.
+  * When I'm on the `/feed` or `/posts` page:
+    * I can add tags to my posts
+      * So that I can show what content is included with my post
+
+### Removing Tags from a Post
+* As a logged in user, I want to be able to remove tags from my posts.
+  * When I'm on the `/feed` or `/posts` page:
+    * I can remove tags from posts
+      * So that I can remove a tag from the post in case it was done on accident
