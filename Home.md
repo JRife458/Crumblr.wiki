@@ -1,3 +1,5 @@
 Welcome to the Crumblr wiki!
 
 [Database Schema](https://github.com/Mancussion/Crumblr/wiki/Database-Schema)
+
+[User Stories](https://github.com/Mancussion/Crumblr/wiki/User-Stories)
